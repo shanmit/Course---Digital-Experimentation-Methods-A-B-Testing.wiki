@@ -16,7 +16,7 @@ Welcome to the Course---Digital-Experimentation-Methods-A-B-Testing wiki!
 * Heterogeneous Treatment Effects (HTE)
 
 4. Improve Sensitivity 
-* Ratio metrics (lift), Clustered SE (correlated observations)
+* Ratio metrics (e.g., lift etc.)
 * Increase N (pooled control group, split sample)
 * Increase effect size (Triggering Experiments)
 * Reduce variance (transform metrics and interleaving design)
