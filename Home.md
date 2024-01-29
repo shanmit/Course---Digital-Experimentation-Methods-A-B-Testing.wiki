@@ -1,4 +1,4 @@
-Welcome to the Course---Digital-Experimentation-Methods-A-B-Testing wiki!
+Welcome to the Course---Digital-Experimentation-Methods-A-B-Testing wiki! Here is the roadmap for this course!
 
 1. A comprehensive overview of AB testing
 
